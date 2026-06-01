@@ -103,7 +103,7 @@ sepal length (cm)    0.000000
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 Make sure Python 3 is installed, then install dependencies:
