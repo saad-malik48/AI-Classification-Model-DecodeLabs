@@ -145,9 +145,3 @@ python classify.py
 
 This project was completed as part of my AI/ML internship at **[Decodelabs](https://decodelabs.com)**.  
 Decodelabs provides hands-on, project-based learning in artificial intelligence and software development.
-
----
-
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
